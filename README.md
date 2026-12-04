@@ -92,7 +92,7 @@ embersat/
 
 ## First sprint
 
-- [ ] Create Git repository and directory structure.
+- [x] Create Git repository and directory structure.
 - [ ] Write mission requirements and interface definitions.
 - [ ] Select flight-controller development board from available hardware.
 - [ ] Define a telemetry packet containing timestamp, sequence, temperature, voltage and operating mode.
